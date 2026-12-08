@@ -1,6 +1,6 @@
 package quanlythuvien;
 
-public class Sach {
+public abstract class Sach implements IThanhtien {
     private String maSach;
     private String ngayNhap;
     private double donGia;
@@ -56,9 +56,8 @@ public class Sach {
         this.nhaXuatBan = nhaXuatBan;
     }
 
-    public double tinhThanhTien() {
-        return 0;
-    }
+    @Override
+    public abstract double tinhThanhTien();
 
     public void hienThiThongTin() {
         System.out.println("Ma sach: " + maSach);

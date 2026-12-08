@@ -109,6 +109,8 @@ public class BTH9 {
         System.out.println("\n===== TONG THANH TIEN =====");
         System.out.println("Tong tien sach giao khoa: " + tongTienSachGiaoKhoa);
         System.out.println("Tong tien sach tham khao: " + tongTienSachThamKhao);
+        double tongTienThuVien = tongTienSachGiaoKhoa + tongTienSachThamKhao;
+        System.out.println("Tong tien tat ca sach trong thu vien: " + tongTienThuVien);
 
         // Tinh trung binh cong don gia sach tham khao
         if (dsSachThamKhao.size() > 0) {
