@@ -1,0 +1,3 @@
+SGK|GK01|Toán 10|Giáo dục|2023|4|25000.0|moi
+SGK|GK02|Ngữ văn 11|Giáo dục|2024|2|30000.0|cu
+STK|TK01|Lập trình Java|Trẻ|2022|3|80000.0|10000.0
